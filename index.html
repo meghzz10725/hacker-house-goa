@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>BIT Catalyst | Hacker House Goa 2026</title>
+
+    <!-- CONNECT CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- ================= FORM ================= -->
+
+        <section class="editor">
+
+            <div class="brand">
+                <span>HHGOA</span>
+                <strong>2026</strong>
+            </div>
+
+            <h1>FRAME IN GOA</h1>
+
+            <p class="subtitle">
+                Create your BIT Catalyst Hacker House frame
+            </p>
+
+            <div class="field">
+                <label for="photoInput">YOUR PHOTO</label>
+
+                <input
+                    type="file"
+                    id="photoInput"
+                    accept="image/*"
+                >
+            </div>
+
+            <div class="field">
+                <label for="nameInput">NAME</label>
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Enter your name"
+                >
+            </div>
+
+            <div class="field">
+                <label for="skillInput">PRIMARY SKILL</label>
+
+                <input
+                    type="text"
+                    id="skillInput"
+                    placeholder="Python / C / Web Development"
+                >
+            </div>
+
+            <div class="field">
+                <label for="xInput">X ID</label>
+
+                <input
+                    type="text"
+                    id="xInput"
+                    placeholder="@yourusername"
+                >
+            </div>
+
+            <button
+                type="button"
+                id="generateBtn"
+            >
+                CREATE MY GOA FRAME ✦
+            </button>
+
+        </section>
+
+
+        <!-- ================= POSTER ================= -->
+
+        <section class="poster-wrap">
+
+            <canvas
+                id="posterCanvas"
+                width="1080"
+                height="1400"
+            ></canvas>
+
+        </section>
+
+
+        <!-- ================= ACTIONS ================= -->
+
+        <div class="actions">
+
+            <button
+                type="button"
+                id="downloadBtn"
+            >
+                ↓ DOWNLOAD
+            </button>
+
+            <button
+                type="button"
+                id="shareBtn"
+            >
+                𝕏 SHARE ON X
+            </button>
+
+        </div>
+
+
+        <!-- ================= RESET ================= -->
+
+        <button
+            type="button"
+            id="resetBtn"
+            class="reset"
+        >
+            ↻ Create another frame
+        </button>
+
+    </main>
+
+
+    <!-- CONNECT JAVASCRIPT -->
+    <script src="index.js"></script>
+
+</body>
+</html>
